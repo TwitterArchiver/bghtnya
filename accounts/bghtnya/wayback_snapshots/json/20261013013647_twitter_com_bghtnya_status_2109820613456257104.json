@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1512976991976402949",
+    "conversation_id": "2109146981142593696",
+    "created_at": "2026-10-13T01:36:47.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T02:36:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109820613456257104"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "149821816",
+          "start": 0,
+          "username": "sfywyq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109820613456257104",
+    "in_reply_to_user_id": "149821816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109146981142593696",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sfywyq 怎么你了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1512976991976402949",
+        "conversation_id": "2109146981142593696",
+        "created_at": "2026-10-13T01:36:47.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T02:36:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109820613456257104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "149821816",
+              "start": 0,
+              "username": "sfywyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109820613456257104",
+        "in_reply_to_user_id": "149821816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109146981142593696",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sfywyq 怎么你了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "149821816",
+        "conversation_id": "2109146981142593696",
+        "created_at": "2026-10-11T05:00:01.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109146981142593696"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109146981142593696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 317,
+          "impression_count": 899684,
+          "like_count": 4084,
+          "quote_count": 52,
+          "reply_count": 1930,
+          "retweet_count": 78
+        },
+        "reply_settings": "everyone",
+        "text": "我算是发现了：\n\n现在VPN出来玩X的\n\n全是他妈的失业的、高认知的穷比"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T02:13:28.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/bghta6",
+                "end": 23,
+                "expanded_url": "https://t.me/bghta6",
+                "start": 0,
+                "url": "https://t.co/NEsfcXr2hm"
+              }
+            ]
+          }
+        },
+        "id": "1512976991976402949",
+        "is_identity_verified": false,
+        "location": "https://github.com/bghtnya",
+        "most_recent_tweet_id": "2109820613456257104",
+        "name": "冰棍好烫喵 🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2056035833543815506",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512976991976402949/1688735742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055187971880759296/_-CqoRg3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11383,
+          "following_count": 2343,
+          "like_count": 190235,
+          "listed_count": 19,
+          "media_count": 4327,
+          "tweet_count": 52138
+        },
+        "url": "https://t.co/NEsfcXr2hm",
+        "username": "bghtnya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-30T09:21:56.000Z",
+        "description": "我来这就是为了交朋友\n我想要看见不同的世界\n\n蓝V：https://t.co/slok6R2L8Y\n蓝V,supergrok/claude/TG/Google Pro代充:https://t.co/MEeYQrnf2A",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "gptibo.com/r/29601D",
+                "end": 49,
+                "expanded_url": "https://gptibo.com/r/29601D",
+                "start": 26,
+                "url": "https://t.co/slok6R2L8Y"
+              },
+              {
+                "display_url": "zhiyiw.ccwu.cc",
+                "end": 109,
+                "expanded_url": "https://zhiyiw.ccwu.cc/",
+                "start": 86,
+                "url": "https://t.co/MEeYQrnf2A"
+              }
+            ]
+          }
+        },
+        "id": "149821816",
+        "is_identity_verified": false,
+        "location": "Guangdong",
+        "most_recent_tweet_id": "2109820200212386056",
+        "name": "之一",
+        "pinned_tweet_id": "2097544703923380674",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085035356727189505/-DhwKhIu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4266,
+          "following_count": 3895,
+          "like_count": 1918,
+          "listed_count": 6,
+          "media_count": 257,
+          "tweet_count": 8576
+        },
+        "url": "",
+        "username": "sfywyq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

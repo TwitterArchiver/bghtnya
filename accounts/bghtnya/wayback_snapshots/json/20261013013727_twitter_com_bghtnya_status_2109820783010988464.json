@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1512976991976402949",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      }
+    ],
+    "conversation_id": "2109678684085125446",
+    "created_at": "2026-10-13T01:37:27.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T02:37:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109820783010988464"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2060988391278379008",
+          "start": 0,
+          "username": "feiyoufei8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109820783010988464",
+    "in_reply_to_user_id": "2060988391278379008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109678684085125446",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@feiyoufei8964 华为好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1512976991976402949",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2109678684085125446",
+        "created_at": "2026-10-13T01:37:27.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T02:37:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109820783010988464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2060988391278379008",
+              "start": 0,
+              "username": "feiyoufei8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109820783010988464",
+        "in_reply_to_user_id": "2060988391278379008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109678684085125446",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@feiyoufei8964 华为好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060988391278379008",
+        "conversation_id": "2109678684085125446",
+        "created_at": "2026-10-12T16:12:48.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:12:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109678684085125446"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109678684085125446",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 190101,
+          "like_count": 76,
+          "quote_count": 0,
+          "reply_count": 53,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我很好奇习主席用的是什么手机？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T02:13:28.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/bghta6",
+                "end": 23,
+                "expanded_url": "https://t.me/bghta6",
+                "start": 0,
+                "url": "https://t.co/NEsfcXr2hm"
+              }
+            ]
+          }
+        },
+        "id": "1512976991976402949",
+        "is_identity_verified": false,
+        "location": "https://github.com/bghtnya",
+        "most_recent_tweet_id": "2109820783010988464",
+        "name": "冰棍好烫喵 🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2056035833543815506",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512976991976402949/1688735742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055187971880759296/_-CqoRg3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11383,
+          "following_count": 2343,
+          "like_count": 190238,
+          "listed_count": 19,
+          "media_count": 4327,
+          "tweet_count": 52140
+        },
+        "url": "https://t.co/NEsfcXr2hm",
+        "username": "bghtnya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T07:35:51.000Z",
+        "description": "欢迎来到包蜜熊二反贼社区🍯\n反对独裁专政CCP，人人有责！\nTG群：https://t.co/mf0NykNuIZ 推特群https://t.co/E5n9OEA8wS\n😋😋😋",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+eGKbLqN6gvlkM…",
+                "end": 57,
+                "expanded_url": "https://t.me/+eGKbLqN6gvlkMThl",
+                "start": 34,
+                "url": "https://t.co/mf0NykNuIZ"
+              },
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 84,
+                "expanded_url": "https://x.com/i/chat/group_join/g2097924755710193945/u5cfR3aNZn",
+                "start": 61,
+                "url": "https://t.co/E5n9OEA8wS"
+              }
+            ]
+          }
+        },
+        "id": "2060988391278379008",
+        "is_identity_verified": true,
+        "location": "Kramat Jati, Indonesia",
+        "most_recent_tweet_id": "2109712768589074643",
+        "name": "包蜜社熊二🍯",
+        "pinned_tweet_id": "2099389980682690630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060988391278379008/1787320405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088741984475516928/n3miLt9x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3597,
+          "following_count": 1825,
+          "like_count": 1171,
+          "listed_count": 3,
+          "media_count": 428,
+          "tweet_count": 2579
+        },
+        "url": "",
+        "username": "feiyoufei8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
